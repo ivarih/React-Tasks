@@ -12,3 +12,6 @@ Week 5
 - [Shared State](https://users.metropolia.fi/~ivarih/shared-state/)
 
 - [File Upload](https://users.metropolia.fi/~ivarih/upload/)
+
+Week 6
+- [Tailwind](https://users.metropolia.fi/~ivarih/tailwind/)
